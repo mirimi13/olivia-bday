@@ -12,22 +12,25 @@ const questions = [
   },
   {
     "category": "Movies • badly explained",
-    "prompt": "This is a rather bad description of a movie. Which one?\n\nA socially isolated and highly devoted bureaucrat develops a crush and inadvertently triggers the collapse of an established consumer economy.",
+    "prompt": "This is a rather bad description of a movie. Which movie are we talking about?",
     "answers": [
       "WALL-E",
       "WALL E",
       "WALLE"
-    ]
+    ],
+    "clue": "A socially isolated and highly devoted bureaucrat develops a crush and inadvertently triggers the collapse of an established consumer economy."
   },
   {
     "category": "Famous people",
-    "prompt": "Which historical figure are we looking for?\n\nPurple marks the birthplace and year of birth; pink marks the place and year of death.",
+    "prompt": "Which historical figure are we looking for?",
     "image": "images/map.png?v=5",
     "answers": [
       "Napoleon",
       "Napoleon Bonaparte",
       "Napoleon I"
-    ]
+    ],
+    "clue": "Purple marks the birthplace and year of birth; pink marks the place and year of death.",
+    "clueClass": "map-note"
   },
   {
     "category": "Music",
@@ -52,12 +55,13 @@ const questions = [
   },
   {
     "category": "Fictional dating profiles",
-    "prompt": "Which fictional character does this dating profile belong to?\n\nSelf-made entrepreneur (please don’t ask how I made my money). Waterfront property. Love hosting. Looking for something serious, ideally with someone I already met years ago. Your marital status is not a dealbreaker.",
+    "prompt": "Which fictional character does this dating profile belong to?",
     "answers": [
       "Jay Gatsby",
       "Gatsby",
       "The Great Gatsby"
-    ]
+    ],
+    "clue": "Self-made entrepreneur (please don’t ask how I made my money). Waterfront property. Love hosting. Looking for something serious, ideally with someone I already met years ago. Your marital status is not a dealbreaker."
   },
   {
     "category": "Album covers",
@@ -80,15 +84,16 @@ const questions = [
   },
   {
     "category": "Villains • lawyer’s defence",
-    "prompt": "Which villain is this lawyer defending?\n\nMy client is a decorated military veteran, a widowed father of two and a committed advocate of order and stability, living with a chronic respiratory condition.",
+    "prompt": "Which villain is this lawyer defending?",
     "answers": [
       "Darth Vader",
       "Anakin Skywalker"
-    ]
+    ],
+    "clue": "My client is a decorated military veteran, a widowed father of two and a committed advocate of order and stability, living with a chronic respiratory condition."
   },
   {
     "category": "Complete the lyrics",
-    "prompt": "Can you complete these lyrics?\n\nHello darkness, my ______________\n\nWhat’s the title of the song? And who is it by?",
+    "prompt": "Can you complete these lyrics?",
     "answers": [
       "old friend"
     ],
@@ -113,7 +118,9 @@ const questions = [
           "Simon & Garfunkel"
         ]
       }
-    ]
+    ],
+    "clue": "Hello darkness, my ______________",
+    "followup": "What’s the title of the song? And who is it by?"
   },
   {
     "category": "Movies",
@@ -126,10 +133,11 @@ const questions = [
   },
   {
     "category": "Music • unnecessarily academic",
-    "prompt": "Which song is described here?\n\nA woman expresses dissatisfaction with the efficiency of the heterosexual matching market and demands immediate divine intervention.",
+    "prompt": "Which song is described here?",
     "answers": [
       "Where Is My Husband"
-    ]
+    ],
+    "clue": "A woman expresses dissatisfaction with the efficiency of the heterosexual matching market and demands immediate divine intervention."
   },
   {
     "category": "Famous people",
@@ -141,10 +149,11 @@ const questions = [
   },
   {
     "category": "Song titles • synonyms",
-    "prompt": "Song titles, but expressed in synonyms. Can you work out the actual title?\n\nReeks of Adolescent Ghost",
+    "prompt": "Song titles, but expressed in synonyms. Can you work out the actual title?",
     "answers": [
       "Smells Like Teen Spirit"
-    ]
+    ],
+    "clue": "Reeks of Adolescent Ghost"
   },
   {
     "category": "Literature",
@@ -167,11 +176,12 @@ const questions = [
   },
   {
     "category": "Book quotes",
-    "prompt": "Which book (also a movie) is this quote from?\n\n“We accept the love we think we deserve.”",
+    "prompt": "Which book (also a movie) is this quote from?",
     "answers": [
       "The Perks of Being a Wallflower",
       "Perks of Being a Wallflower"
-    ]
+    ],
+    "clue": "“We accept the love we think we deserve.”"
   },
   {
     "category": "Album covers",
@@ -198,7 +208,7 @@ const questions = [
   },
   {
     "category": "Villains • lawyer’s defence",
-    "prompt": "Which villain is this lawyer defending?\n\nMy client merely wanted to provide affordable clothing made from locally sourced materials.",
+    "prompt": "Which villain is this lawyer defending?",
     "answers": [
       "Cruella de Vil",
       "Cruella"
@@ -206,7 +216,8 @@ const questions = [
     "contains": [
       "cruella",
       "cruela"
-    ]
+    ],
+    "clue": "My client merely wanted to provide affordable clothing made from locally sourced materials."
   },
   {
     "category": "Music • dramatic reading",
@@ -218,18 +229,20 @@ const questions = [
   },
   {
     "category": "Movie quotes",
-    "prompt": "From which movie is this quote?\n\nSay Auf Wiedersehen to your nazi balls.",
+    "prompt": "From which movie is this quote?",
     "answers": [
       "Inglourious Basterds",
       "Inglorious Basterds"
     ],
-    "italic": "Auf Wiedersehen"
+    "italic": "Auf Wiedersehen",
+    "clue": "Say Auf Wiedersehen to your nazi balls."
   },
   {
     "category": "Song titles • synonyms",
-    "prompt": "Song titles, but expressed in synonyms. Can you work out the actual title?\n\nJogging to an ascending little mountain",
+    "prompt": "Song titles, but expressed in synonyms. Can you work out the actual title?",
     "answers": [
       "Running Up That Hill"
-    ]
+    ],
+    "clue": "Jogging to an ascending little mountain"
   }
 ];
