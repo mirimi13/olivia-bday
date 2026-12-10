@@ -8,7 +8,7 @@ const questions = [
       "The Prince of Bel Air",
       "Prince of Bel Air"
     ],
-    "audio": "audio/intro.mp3"
+    "audio": "audio/intro.mp3?v=5"
   },
   {
     "category": "Movies • badly explained",
@@ -22,7 +22,7 @@ const questions = [
   {
     "category": "Famous people",
     "prompt": "Which historical figure are we looking for?\n\nPurple marks the birthplace and year of birth; pink marks the place and year of death.",
-    "image": "images/map.jpg?v=3",
+    "image": "images/map.png?v=5",
     "answers": [
       "Napoleon",
       "Napoleon Bonaparte",
@@ -48,7 +48,7 @@ const questions = [
         ]
       }
     ],
-    "audio": "audio/heaven.mp3"
+    "audio": "audio/heaven.mp3?v=5"
   },
   {
     "category": "Fictional dating profiles",
