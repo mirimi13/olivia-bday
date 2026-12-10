@@ -4,3 +4,5 @@
 
 .dots button{background:#7827ae;color:white}.dots button.done{background:#e52691;color:white}.clue{color:#e52691;font-size:clamp(21px,5.6vw,27px);font-weight:650;line-height:1.35;white-space:pre-line;margin:20px 0}.clue.map-note{color:#54208a;font-size:clamp(15px,4vw,18px);font-weight:500;margin:12px 0}.dots button.current{outline-color:#54208a}
 [hidden]{display:none!important}.dots{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}.dots button.current{background:#e52691;outline:2px solid #7827ae;outline-offset:2px}#picture{max-height:52vh}#clue.history{font-size:clamp(16px,4.4vw,20px);line-height:1.55}#number{display:block;margin-top:12px}#game .dots{margin-top:24px}
+
+.cv-row{margin-bottom:12px}.cv-row u{text-underline-offset:3px;text-decoration-thickness:1.5px}
