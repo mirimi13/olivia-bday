@@ -140,11 +140,19 @@ const questions = [
     "clue": "A woman expresses dissatisfaction with the efficiency of the heterosexual matching market and demands immediate divine intervention."
   },
   {
-    "category": "Famous people",
-    "prompt": "Who is shown here?",
-    "image": "images/portrait.jpg",
+    "prompt": "Which book is represented by these emojis?",
+    "clue": "🐇 ⏱️ 🕳️ 🎩 ♥️ 👑 💤",
     "answers": [
-      "Audrey Hepburn"
+      "Alice",
+      "Alice in Wonderland",
+      "Alice’s Adventures in Wonderland",
+      "Alice Adventures in Wonderland",
+      "Alice Adventure in Wonderland",
+      "Alices Adventure in Wonderland",
+      "Alice’s Adventure in Wonderland",
+      "Alice in the Wonderland",
+      "Les Aventures d’Alice au pays des merveilles",
+      "Alice au pays des merveilles"
     ]
   },
   {
@@ -236,13 +244,5 @@ const questions = [
     ],
     "italic": "Auf Wiedersehen",
     "clue": "Say Auf Wiedersehen to your nazi balls."
-  },
-  {
-    "category": "Song titles • synonyms",
-    "prompt": "Song titles, but expressed in synonyms. Can you work out the actual title?",
-    "answers": [
-      "Running Up That Hill"
-    ],
-    "clue": "Jogging to an ascending little mountain"
   }
 ];
