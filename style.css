@@ -3,3 +3,5 @@
 .destination{border:2px solid #e52691;border-radius:12px;padding:20px;text-align:center;color:#54208a}
 
 .dots button{background:#7827ae;color:white}.dots button.done{background:#e52691;color:white}.clue{color:#e52691;font-size:clamp(21px,5.6vw,27px);font-weight:650;line-height:1.35;white-space:pre-line;margin:20px 0}.clue.map-note{color:#54208a;font-size:clamp(15px,4vw,18px);font-weight:500;margin:12px 0}.dots button.current{outline-color:#54208a}
+
+.modal-overlay{position:fixed;inset:0;z-index:10;background:#54208a30;backdrop-filter:blur(5px);display:grid;place-items:center;padding:18px}.modal-box{background:white;border:4px solid #e52691;border-radius:22px;padding:24px;max-width:460px;width:100%;text-align:center;box-shadow:0 12px 50px #54208a44;animation:pop .35s ease-out}.modal-box h2{color:#e52691;font-size:32px;margin:0 0 16px}.modal-box p{font-size:20px;font-weight:650}.modal-box button{margin-top:12px}@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}@media(prefers-reduced-motion:reduce){.modal-box{animation:none}}

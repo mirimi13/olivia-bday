@@ -50,7 +50,7 @@ const questions = [
     "direction": "Down"
   },
   {
-    "prompt": "Which album is this?",
+    "prompt": "What is this album commonly known as? Omit the initial “The”.",
     "clue": "",
     "image": "b.jpg",
     "gridNumber": 13,
@@ -92,7 +92,7 @@ const questions = [
     "direction": "Across"
   },
   {
-    "prompt": "This is the cover of an album. Which band made it? Omit the initial “The”.",
+    "prompt": "Which band released this album? Omit the initial “The”.",
     "clue": "",
     "image": "a.jpg",
     "gridNumber": 7,
@@ -100,7 +100,7 @@ const questions = [
   },
   {
     "prompt": "Which book is represented by these emojis?",
-    "clue": "🐍🐘 🎩 ✈️ 🌹 ⭐",
+    "clue": "🐍🐘 🎩 ✈️ 🌹 ⭐ 🦊",
     "image": null,
     "gridNumber": 8,
     "direction": "Across"

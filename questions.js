@@ -174,15 +174,6 @@ const questions = [
     ]
   },
   {
-    "category": "Music • sung by us",
-    "prompt": "Which song is being performed here (title of the song)?",
-    "answers": [
-      "Toxic"
-    ],
-    "audio": "audio/performance.mp3",
-    "pending": true
-  },
-  {
     "category": "Book quotes",
     "prompt": "Which book (also a movie) is this quote from?",
     "answers": [
