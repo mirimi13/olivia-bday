@@ -193,7 +193,7 @@ const questions = [
   },
   {
     "category": "Album covers",
-    "prompt": "This is the cover of an (amazing) album. What’s the name of the album? And by which artist?",
+    "prompt": "This is the cover of an album. What’s the name of the album? And by which artist?",
     "image": "images/album2.jpg",
     "fields": [
       {

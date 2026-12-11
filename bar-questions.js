@@ -79,7 +79,7 @@ const questions = [
   },
   {
     "prompt": "Whose fictional Google search history is this?",
-    "clue": "08:32 – British Museum opening hours\n09:14 – how to finish writing a book\n11:42 – why do I have no money\n14:32 – how to overthrow the capitalist system\n14:34 – how to ask a friend for money without sounding desperate\n23:45 – publisher deadline extension email template",
+    "clue": "08:32 – British Museum opening hours\n10:14 – why do I have no money\n11:42 – how to ask a friend for money without sounding desperate\n13:26 – how often should you wash your beard\n13:28 – homemade beard oil for people on a budget\n15:48 – which Hunger Games character am I quiz\n17:12 – how to stop getting distracted while writing\n19:32 – how to finish writing a book\n19:34 – how do you spell bourgoisie\n19:36 – how to overthrow the capitalist system\n23:59 – publisher deadline extension email template",
     "image": null,
     "gridNumber": 3,
     "direction": "Across"
@@ -92,7 +92,7 @@ const questions = [
     "direction": "Across"
   },
   {
-    "prompt": "This is the cover of an (amazing) album. Which band made it? Omit the initial “The”.",
+    "prompt": "This is the cover of an album. Which band made it? Omit the initial “The”.",
     "clue": "",
     "image": "a.jpg",
     "gridNumber": 7,
@@ -106,7 +106,7 @@ const questions = [
     "direction": "Across"
   },
   {
-    "prompt": "This is the cover of an (amazing) album. Who is the artist?",
+    "prompt": "This is the cover of an album. Who is the artist?",
     "clue": "",
     "image": "c.jpg",
     "gridNumber": 10,
