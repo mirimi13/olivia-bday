@@ -1,4 +1,4 @@
-const app=document.querySelector('#app'),clock=document.querySelector('#clock'),key='olivia-viewpoint-v7';
+const app=document.querySelector('#app'),clock=document.querySelector('#clock'),key='olivia-viewpoint-v8';
 let s={start:0,index:0,correct:{},draft:{},finished:false};try{const old=JSON.parse(localStorage.getItem(key));if(old)s=old}catch(e){}
 function save(){try{localStorage.setItem(key,JSON.stringify(s))}catch(e){}}
 const total=questions.length, fieldsFor=q=>q.fields||[q], points=questions.reduce((n,q)=>n+fieldsFor(q).length,0), score=()=>Object.values(s.correct).reduce((n,a)=>n+a.filter(Boolean).length,0), complete=i=>fieldsFor(questions[i]).every((_,j)=>s.correct[i]?.[j]); let advance, activeAudio, audioQuestion;

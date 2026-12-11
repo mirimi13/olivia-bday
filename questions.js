@@ -229,11 +229,12 @@ const questions = [
   },
   {
     "category": "Music • dramatic reading",
-    "prompt": "This is a dramatic reading of a famous song. Do you recognise it? We are looking for the title of the song.",
+    "prompt": "This is a dramatic reading of a famous song. Do you recognise it? We are looking for the title of the song. We also accept the original artist as an answer.",
     "answers": [
-      "Wrecking Ball"
+      "Flowers",
+      "Miley Cyrus"
     ],
-    "audio": "audio/reading-miri.mp3"
+    "audio": "audio/flowers.m4a?v=8"
   },
   {
     "category": "Movie quotes",
