@@ -121,7 +121,7 @@ const questions = [
   },
   {
     "prompt": "This is a rather bad description of a movie. Which movie are we talking about?",
-    "clue": "His wife dies in front of his eyes and his only son is disabled after a brutal attack in front of his home. Some time later, the son is kidnapped and the father travels many miles with the help of strangers to get him back.",
+    "clue": "A wife dies in front of her husband’s eyes and their only surviving son is left disabled after a brutal attack outside their home. Years later, the son is kidnapped, forcing the father to embark on a dangerous journey with the help of strangers to get him back.",
     "image": null,
     "gridNumber": 15,
     "direction": "Across"

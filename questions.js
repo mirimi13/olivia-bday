@@ -228,6 +228,15 @@ const questions = [
     "audio": "audio/flowers.m4a?v=8"
   },
   {
+    "category": "Music • dramatic reading",
+    "prompt": "This is a dramatic reading of a famous song. Do you recognise it? We are looking for the title of the song. We also accept the original artist as an answer.",
+    "answers": [
+      "Umbrella",
+      "Rihanna"
+    ],
+    "audio": "audio/umbrella.m4a?v=15"
+  },
+  {
     "category": "Movie quotes",
     "prompt": "From which movie is this quote?",
     "answers": [
