@@ -132,6 +132,15 @@ const questions = [
     ]
   },
   {
+    "category": "Music • dramatic reading",
+    "prompt": "This is a dramatic reading of a famous song. Do you recognise it? We are looking for the title of the song. We also accept the original artist as an answer.",
+    "answers": [
+      "Flowers",
+      "Miley Cyrus"
+    ],
+    "audio": "audio/flowers.m4a?v=8"
+  },
+  {
     "category": "Music • unnecessarily academic",
     "prompt": "Which song is described here?",
     "answers": [
@@ -219,13 +228,14 @@ const questions = [
     "clue": "My client merely wanted to provide affordable clothing made from locally sourced materials."
   },
   {
-    "category": "Music • dramatic reading",
-    "prompt": "This is a dramatic reading of a famous song. Do you recognise it? We are looking for the title of the song. We also accept the original artist as an answer.",
+    "category": "Movie quotes",
+    "prompt": "From which movie is this quote?",
     "answers": [
-      "Flowers",
-      "Miley Cyrus"
+      "Inglourious Basterds",
+      "Inglorious Basterds"
     ],
-    "audio": "audio/flowers.m4a?v=8"
+    "italic": "Auf Wiedersehen",
+    "clue": "Say Auf Wiedersehen to your nazi balls."
   },
   {
     "category": "Music • dramatic reading",
@@ -235,15 +245,5 @@ const questions = [
       "Rihanna"
     ],
     "audio": "audio/umbrella.m4a?v=15"
-  },
-  {
-    "category": "Movie quotes",
-    "prompt": "From which movie is this quote?",
-    "answers": [
-      "Inglourious Basterds",
-      "Inglorious Basterds"
-    ],
-    "italic": "Auf Wiedersehen",
-    "clue": "Say Auf Wiedersehen to your nazi balls."
   }
 ];
